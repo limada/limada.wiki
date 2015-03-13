@@ -3,7 +3,7 @@ see: [markdown-docs](https://github.com/limada/limada/wiki/Markdown)
 ##### limada
 [TextAttributeVisitor](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/TextAttributeVisitor.cs)
 
-[FontDataAttribute](https://github.com/limada/limada/blob/master/src/Limaki.View/Xwt/FontDataAttribute.cs): replaces some of Xwt-FontAttributes
+[FontDataAttribute](https://github.com/limada/limada/blob/master/src/Limaki.View/Xwt/FontDataAttribute.cs): FontFamily and FontSize
 
 [TextViewer](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/TextViewer.cs) [TextViewerTextType](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/TextViewerTextType.cs) [TextViewerWidget](https://github.com/limada/limada/blob/master/src/Limaki.View/Xwt/TextViewerWidget.cs) [ITextViewerBackend](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/ITextViewerBackend.cs)
 
