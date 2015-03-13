@@ -5,6 +5,8 @@ see: [RichText](https://github.com/limada/limada/wiki/RichText)
 
 [Markdown Syntax Documentation](http://daringfireball.net/projects/markdown/syntax)
 
+[mastering markdown](https://guides.github.com/features/mastering-markdown/)
+
 ##### xwt
 [MarkdownTextFormat.cs](https://github.com/mono/xwt/blob/master/Xwt/Xwt.Formats/MarkdownTextFormat.cs)
 
