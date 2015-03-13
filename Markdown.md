@@ -3,6 +3,8 @@ see: [RichText](https://github.com/limada/limada/wiki/RichText)
 ##### markdown
 [CommonMark](http://commonmark.org/)
 
+[Markdown Syntax Documentation](http://daringfireball.net/projects/markdown/syntax)
+
 ##### xwt
 [MarkdownTextFormat.cs](https://github.com/mono/xwt/blob/master/Xwt/Xwt.Formats/MarkdownTextFormat.cs)
 
