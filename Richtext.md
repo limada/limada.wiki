@@ -6,6 +6,7 @@ see: [markdown-docs](https://github.com/limada/limada/wiki/Markdown)
 
 [TextViewer](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/TextViewer.cs) [TextViewerTextType](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/TextViewerTextType.cs) [TextViewerWidget](https://github.com/limada/limada/blob/master/src/Limaki.View/Xwt/TextViewerWidget.cs) [ITextViewerBackend](https://github.com/limada/limada/blob/master/src/Limaki.View/Limaki.View/Vidgets/ITextViewerBackend.cs) 
 [Wpf TextViewerWidgetBackend](https://github.com/limada/limada/blob/master/src/Limaki.View.XwtWpf/Limaki.View.WpfBackend/XwtBackends/TextViewerWidgetBackend.cs)  [Wpf TextViewerWithToolStripWidgetBackend](https://github.com/limada/limada/blob/master/src/Limaki.View.XwtWpf/Limaki.View.WpfBackend/XwtBackends/TextViewerWithToolStripWidgetBackend.cs)
+
 [Swf TextViewerBackend](https://github.com/limada/limada/blob/master/src/Limaki.View.Swf/Limaki.View.SwfBackend/VidgetBackends/TextViewerBackend.cs)
 
 [Playground/DocumentObjectModel](https://github.com/limada/limada/blob/master/src/Limaki.Tests/Playground/DocumentObjectModel/DOM.cs) 
