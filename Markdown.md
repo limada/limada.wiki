@@ -1,4 +1,4 @@
-see: [https://github.com/limada/limada/wiki/RichText)
+see: [RichText](https://github.com/limada/limada/wiki/RichText)
 
 ##### markdown
 [CommonMark](http://commonmark.org/)
