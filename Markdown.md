@@ -21,3 +21,5 @@ see: [RichText](https://github.com/limada/limada/wiki/RichText)
 ##### android
 
 [bypass - markdown to spannable](https://github.com/Uncodin/bypass/tree/master/platform/android)
+
+[MarkdownView](https://github.com/falnatsheh/MarkdownView/)
