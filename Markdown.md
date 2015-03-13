@@ -18,4 +18,6 @@ see: [RichText](https://github.com/limada/limada/wiki/RichText)
 ##### wpf
 [Markdown-Edit](https://github.com/mike-ward/Markdown-Edit): plaintext-editor with preview in extra window
 
+##### android
 
+[bypass - markdown to spannable](https://github.com/Uncodin/bypass/tree/master/platform/android)
