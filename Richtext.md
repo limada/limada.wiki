@@ -28,6 +28,10 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 ##### gtk
 [Xwt.Gtk/ RichTextViewBackend](https://github.com/mono/xwt/blob/master/Xwt.Gtk/Xwt.GtkBackend/RichTextViewBackend.cs) contains IRichTextBuffer implementation
 
+##### android
+[Html: spanned <-> html](http://developer.android.com/reference/android/text/Html.html)
+[spanned](http://developer.android.com/reference/android/text/Spanned.html)
+
 ##### xaml
 [TextBlock-Properties](https://msdn.microsoft.com/en-us/library/system.windows.controls.textblock_properties%28v=vs.110%29.aspx)
 [Inline-Element](https://msdn.microsoft.com/en-us/library/system.windows.documents.inline%28v=vs.110%29.aspx#inheritanceContinued)
