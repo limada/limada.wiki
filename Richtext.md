@@ -30,7 +30,10 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 
 ##### android
 [Html](http://developer.android.com/reference/android/text/Html.html)
-[spanned](http://developer.android.com/reference/android/text/Spanned.html)
+[Spanned](http://developer.android.com/reference/android/text/Spanned.html)
+[SpannableStringBuilder](http://developer.android.com/reference/android/text/SpannableStringBuilder.html#setSpan%28java.lang.Object,%20int,%20int,%20int%29)
+[SpannableString](http://developer.android.com/reference/android/text/SpannableString.html#setSpan%28java.lang.Object,%20int,%20int,%20int%29)
+[android.text.style](http://developer.android.com/reference/android/text/style/package-summary.html)
 
 ##### xaml
 [TextBlock-Properties](https://msdn.microsoft.com/en-us/library/system.windows.controls.textblock_properties%28v=vs.110%29.aspx)
