@@ -25,6 +25,8 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 ##### wpf
 [Xwt.Wpf / RichTextViewBackend](https://github.com/mono/xwt/blob/master/Xwt.WPF/Xwt.WPFBackend/RichTextViewBackend.cs) contains IRichTextBuffer implementation
 
+[Flowdocument](https://msdn.microsoft.com/en-us/library/aa970909(v=vs.110).aspx)
+
 ##### gtk
 [Xwt.Gtk/ RichTextViewBackend](https://github.com/mono/xwt/blob/master/Xwt.Gtk/Xwt.GtkBackend/RichTextViewBackend.cs) contains IRichTextBuffer implementation
 
