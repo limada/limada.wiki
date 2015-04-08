@@ -1,18 +1,16 @@
-[Office Open Xml](http://en.wikipedia.org/wiki/Office_Open_XML)
+++[Odf](http://en.wikipedia.org/wiki/OpenDocument)
+
 
 [AODL](https://wiki.openoffice.org/wiki/AODL)
 
-https://github.com/andiwand/OpenDocument.java
+[OpenDocument](https://github.com/andiwand/OpenDocument.java)
 
-https://github.com/kogmbh/ViewerJS
+[ViewerJS](https://github.com/kogmbh/ViewerJS)
 
 [WebOdf.js](https://github.com/kogmbh/WebODF)
 
 
+++[Office Open Xml](http://en.wikipedia.org/wiki/Office_Open_XML)
 
-
-
-[Odf](http://en.wikipedia.org/wiki/OpenDocument)
-
-https://github.com/OfficeDev/Open-XML-SDK
+[Open-XML-SDK](https://github.com/OfficeDev/Open-XML-SDK)
 
