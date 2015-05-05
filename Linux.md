@@ -1,0 +1,1 @@
+to run on linux, libwebkitgtk-1.0-0 needs to be installed
