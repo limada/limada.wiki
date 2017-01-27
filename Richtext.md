@@ -42,4 +42,7 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 [Inline-Element](https://msdn.microsoft.com/en-us/library/system.windows.documents.inline%28v=vs.110%29.aspx#inheritanceContinued)
 
 #### rtf
+
 https://github.com/Novlr/rtf2html
+
+https://github.com/jokecamp/RtfConverter
