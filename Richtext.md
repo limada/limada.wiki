@@ -41,4 +41,6 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 [TextBlock-Properties](https://msdn.microsoft.com/en-us/library/system.windows.controls.textblock_properties%28v=vs.110%29.aspx)
 [Inline-Element](https://msdn.microsoft.com/en-us/library/system.windows.documents.inline%28v=vs.110%29.aspx#inheritanceContinued)
 
-
+#### rtf
+https://github.com/lazygyu/RTF-parser
+https://github.com/Novlr/rtf2html
