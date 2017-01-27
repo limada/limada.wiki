@@ -5,9 +5,7 @@
 
 [OpenDocument](https://github.com/andiwand/OpenDocument.java)
 
-[ViewerJS](https://github.com/kogmbh/ViewerJS)
-
-[WebOdf.js](https://github.com/kogmbh/WebODF)
+[ViewerJS](https://github.com/kogmbh/ViewerJS) [WebOdf.js](https://github.com/kogmbh/WebODF) : tested, is shown on linux-webview; 
 
 
 ####[Office Open Xml](http://en.wikipedia.org/wiki/Office_Open_XML)
