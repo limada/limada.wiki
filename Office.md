@@ -11,4 +11,6 @@
 ####[Office Open Xml](http://en.wikipedia.org/wiki/Office_Open_XML)
 
 [Open-XML-SDK](https://github.com/OfficeDev/Open-XML-SDK)
+[Open-XML-Powertools](https://github.com/OfficeDev/Open-Xml-PowerTools)
+
 
