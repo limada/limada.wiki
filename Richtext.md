@@ -47,5 +47,5 @@ https://github.com/Novlr/rtf2html
 
 https://github.com/jokecamp/RtfConverter
 
-https://github.com/erdomke/BracketPipe/
+https://github.com/erdomke/RtfPipe
 
