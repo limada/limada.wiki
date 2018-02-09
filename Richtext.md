@@ -46,3 +46,6 @@ https://github.com/mono/xwt/blob/master/Xwt/Xwt.Drawing/UnderlineTextAttribute.c
 https://github.com/Novlr/rtf2html
 
 https://github.com/jokecamp/RtfConverter
+
+https://github.com/erdomke/BracketPipe/
+
